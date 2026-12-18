@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuditoriaRouteImport } from './routes/auditoria'
+import { Route as CadeiaFriaRouteImport } from './routes/cadeia-fria'
+import { Route as CamerasRouteImport } from './routes/cameras'
+import { Route as ExpedicaoRouteImport } from './routes/expedicao'
+import { Route as GemeoRouteImport } from './routes/gemeo'
+import { Route as InteligenciaRouteImport } from './routes/inteligencia'
+import { Route as OcorrenciasRouteImport } from './routes/ocorrencias'
+import { Route as RelatoriosRouteImport } from './routes/relatorios'
+import { Route as TestarRouteImport } from './routes/testar'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuditoriaRoute = AuditoriaRouteImport.update({
+  id: '/auditoria',
+  path: '/auditoria',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CadeiaFriaRoute = CadeiaFriaRouteImport.update({
+  id: '/cadeia-fria',
+  path: '/cadeia-fria',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CamerasRoute = CamerasRouteImport.update({
+  id: '/cameras',
+  path: '/cameras',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExpedicaoRoute = ExpedicaoRouteImport.update({
+  id: '/expedicao',
+  path: '/expedicao',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GemeoRoute = GemeoRouteImport.update({
+  id: '/gemeo',
+  path: '/gemeo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InteligenciaRoute = InteligenciaRouteImport.update({
+  id: '/inteligencia',
+  path: '/inteligencia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OcorrenciasRoute = OcorrenciasRouteImport.update({
+  id: '/ocorrencias',
+  path: '/ocorrencias',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RelatoriosRoute = RelatoriosRouteImport.update({
+  id: '/relatorios',
+  path: '/relatorios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TestarRoute = TestarRouteImport.update({
+  id: '/testar',
+  path: '/testar',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/auditoria': typeof AuditoriaRoute
+  '/cadeia-fria': typeof CadeiaFriaRoute
+  '/cameras': typeof CamerasRoute
+  '/expedicao': typeof ExpedicaoRoute
+  '/gemeo': typeof GemeoRoute
+  '/inteligencia': typeof InteligenciaRoute
+  '/ocorrencias': typeof OcorrenciasRoute
+  '/relatorios': typeof RelatoriosRoute
+  '/testar': typeof TestarRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/auditoria': typeof AuditoriaRoute
+  '/cadeia-fria': typeof CadeiaFriaRoute
+  '/cameras': typeof CamerasRoute
+  '/expedicao': typeof ExpedicaoRoute
+  '/gemeo': typeof GemeoRoute
+  '/inteligencia': typeof InteligenciaRoute
+  '/ocorrencias': typeof OcorrenciasRoute
+  '/relatorios': typeof RelatoriosRoute
+  '/testar': typeof TestarRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/auditoria': typeof AuditoriaRoute
+  '/cadeia-fria': typeof CadeiaFriaRoute
+  '/cameras': typeof CamerasRoute
+  '/expedicao': typeof ExpedicaoRoute
+  '/gemeo': typeof GemeoRoute
+  '/inteligencia': typeof InteligenciaRoute
+  '/ocorrencias': typeof OcorrenciasRoute
+  '/relatorios': typeof RelatoriosRoute
+  '/testar': typeof TestarRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/auditoria'
+    | '/cadeia-fria'
+    | '/cameras'
+    | '/expedicao'
+    | '/gemeo'
+    | '/inteligencia'
+    | '/ocorrencias'
+    | '/relatorios'
+    | '/testar'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/auditoria'
+    | '/cadeia-fria'
+    | '/cameras'
+    | '/expedicao'
+    | '/gemeo'
+    | '/inteligencia'
+    | '/ocorrencias'
+    | '/relatorios'
+    | '/testar'
+  id:
+    | '__root__'
+    | '/'
+    | '/auditoria'
+    | '/cadeia-fria'
+    | '/cameras'
+    | '/expedicao'
+    | '/gemeo'
+    | '/inteligencia'
+    | '/ocorrencias'
+    | '/relatorios'
+    | '/testar'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuditoriaRoute: typeof AuditoriaRoute
+  CadeiaFriaRoute: typeof CadeiaFriaRoute
+  CamerasRoute: typeof CamerasRoute
+  ExpedicaoRoute: typeof ExpedicaoRoute
+  GemeoRoute: typeof GemeoRoute
+  InteligenciaRoute: typeof InteligenciaRoute
+  OcorrenciasRoute: typeof OcorrenciasRoute
+  RelatoriosRoute: typeof RelatoriosRoute
+  TestarRoute: typeof TestarRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/auditoria': {
+      id: '/auditoria'
+      path: '/auditoria'
+      fullPath: '/auditoria'
+      preLoaderRoute: typeof AuditoriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cadeia-fria': {
+      id: '/cadeia-fria'
+      path: '/cadeia-fria'
+      fullPath: '/cadeia-fria'
+      preLoaderRoute: typeof CadeiaFriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cameras': {
+      id: '/cameras'
+      path: '/cameras'
+      fullPath: '/cameras'
+      preLoaderRoute: typeof CamerasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/expedicao': {
+      id: '/expedicao'
+      path: '/expedicao'
+      fullPath: '/expedicao'
+      preLoaderRoute: typeof ExpedicaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gemeo': {
+      id: '/gemeo'
+      path: '/gemeo'
+      fullPath: '/gemeo'
+      preLoaderRoute: typeof GemeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/inteligencia': {
+      id: '/inteligencia'
+      path: '/inteligencia'
+      fullPath: '/inteligencia'
+      preLoaderRoute: typeof InteligenciaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ocorrencias': {
+      id: '/ocorrencias'
+      path: '/ocorrencias'
+      fullPath: '/ocorrencias'
+      preLoaderRoute: typeof OcorrenciasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/relatorios': {
+      id: '/relatorios'
+      path: '/relatorios'
+      fullPath: '/relatorios'
+      preLoaderRoute: typeof RelatoriosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/testar': {
+      id: '/testar'
+      path: '/testar'
+      fullPath: '/testar'
+      preLoaderRoute: typeof TestarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuditoriaRoute: AuditoriaRoute,
+  CadeiaFriaRoute: CadeiaFriaRoute,
+  CamerasRoute: CamerasRoute,
+  ExpedicaoRoute: ExpedicaoRoute,
+  GemeoRoute: GemeoRoute,
+  InteligenciaRoute: InteligenciaRoute,
+  OcorrenciasRoute: OcorrenciasRoute,
+  RelatoriosRoute: RelatoriosRoute,
+  TestarRoute: TestarRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
