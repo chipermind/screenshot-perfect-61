@@ -1,0 +1,82 @@
+{
+  "licenca": "Mixkit Stock Video Free License — uso comercial permitido, sem marca d'água. Fonte: https://mixkit.co/license/",
+  "videos": {
+    "empilhadeira_corredor": {
+      "url": "https://assets.mixkit.co/videos/45848/45848-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/view-of-a-forklift-driver-operating-in-a-warehouse-45848/"
+    },
+    "caminhao_chegando": {
+      "url": "https://assets.mixkit.co/videos/23011/23011-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/freight-truck-arriving-at-the-warehouse-23011/"
+    },
+    "operador_dirigindo": {
+      "url": "https://assets.mixkit.co/videos/24127/24127-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/a-worker-driving-through-the-warehouse-24127/"
+    },
+    "inventario": {
+      "url": "https://assets.mixkit.co/videos/4705/4705-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/young-worker-doing-inventory-4705/"
+    },
+    "homem_andando_1": {
+      "url": "https://assets.mixkit.co/videos/23124/23124-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/worker-man-walking-in-a-warehouse-23124/"
+    },
+    "homem_andando_2": {
+      "url": "https://assets.mixkit.co/videos/23551/23551-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/man-walking-through-the-warehouse-23551/"
+    },
+    "engenheiro_armazem": {
+      "url": "https://assets.mixkit.co/videos/23010/23010-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/an-engineer-working-through-the-warehouse-23010/"
+    },
+    "galpao_industrial": {
+      "url": "https://assets.mixkit.co/videos/21946/21946-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/industrial-warehouse-facility-21946/"
+    },
+    "carretas_patio": {
+      "url": "https://assets.mixkit.co/videos/30453/30453-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/trailers-parked-outside-a-warehouse-30453/"
+    },
+    "manobra_caminhao": {
+      "url": "https://assets.mixkit.co/videos/23852/23852-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/working-giving-directions-to-freight-truck-23852/"
+    },
+    "guia_caminhao_patio": {
+      "url": "https://assets.mixkit.co/videos/23174/23174-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/worker-leading-a-freight-truck-in-the-parking-23174/"
+    },
+    "conversa_operador": {
+      "url": "https://assets.mixkit.co/videos/23303/23303-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/businessman-talking-to-lifting-vehicle-operator-23303/"
+    },
+    "galpoes_externo": {
+      "url": "https://assets.mixkit.co/videos/21949/21949-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/two-large-warehouses-21949/"
+    },
+    "camera_ptz": {
+      "url": "https://assets.mixkit.co/videos/48922/48922-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/security-camera-rotates-and-follow-the-object-48922/"
+    },
+    "suspeitos_cftv": {
+      "url": "https://assets.mixkit.co/videos/31372/31372-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/two-thieves-recorded-on-a-security-camera-31372/"
+    },
+    "central_monitoramento": {
+      "url": "https://assets.mixkit.co/videos/23268/23268-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/security-camera-crew-working-in-control-center-23268/"
+    },
+    "sala_monitoramento": {
+      "url": "https://assets.mixkit.co/videos/23016/23016-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/surveillance-team-looking-at-monitors-23016/"
+    },
+    "alarme_central": {
+      "url": "https://assets.mixkit.co/videos/23103/23103-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/police-control-room-receive-an-alarm-23103/"
+    },
+    "caminhao_rodovia": {
+      "url": "https://assets.mixkit.co/videos/28787/28787-360.mp4",
+      "pagina": "https://mixkit.co/free-stock-video/cargo-truck-driving-on-the-highway-28787/"
+    }
+  },
+  "observacao": "Os links são hotlinks diretos (360p). Se algum não carregar, o componente deve cair no fallback de feed simulado (canvas com ruído + overlay). Para produção da demo, baixe as versões 720p/1080p nas páginas e coloque em /public/media/ com o mesmo nome da chave."
+}

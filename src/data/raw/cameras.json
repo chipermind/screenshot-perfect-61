@@ -1,0 +1,381 @@
+[
+  {
+    "id": "CAM-01",
+    "nome": "Portaria — entrada de veículos",
+    "zona": "PORT",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 148,
+    "status": "online",
+    "video": "carretas_patio",
+    "analiticos": [
+      "LPR (placas)",
+      "Linha virtual"
+    ],
+    "ip": "10.20.6.101",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-02",
+    "nome": "Portaria — catraca pedestres",
+    "zona": "PORT",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 126,
+    "status": "online",
+    "video": "homem_andando_2",
+    "analiticos": [
+      "Contagem de pessoas",
+      "Permanência"
+    ],
+    "ip": "10.20.6.102",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-03",
+    "nome": "Pátio — visão geral",
+    "zona": "PATIO",
+    "modelo": "PTZ 2MP 30x",
+    "resolucao": "1920x1080",
+    "fps": 15,
+    "latencia_ms": 190,
+    "status": "online",
+    "video": "galpoes_externo",
+    "analiticos": [
+      "Veículos parados",
+      "Intrusão noturna"
+    ],
+    "ip": "10.20.6.103",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-04",
+    "nome": "Pátio — fila de carretas",
+    "zona": "PATIO",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 182,
+    "status": "online",
+    "video": "manobra_caminhao",
+    "analiticos": [
+      "LPR (placas)",
+      "Permanência de veículo"
+    ],
+    "ip": "10.20.6.104",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-05",
+    "nome": "Doca D1 — recebimento",
+    "zona": "REC",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 177,
+    "status": "online",
+    "video": "caminhao_chegando",
+    "analiticos": [
+      "Contagem de volumes",
+      "Abertura de baú"
+    ],
+    "ip": "10.20.6.105",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-06",
+    "nome": "Doca D2/D3 — recebimento",
+    "zona": "REC",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 155,
+    "status": "online",
+    "video": "guia_caminhao_patio",
+    "analiticos": [
+      "Contagem de volumes"
+    ],
+    "ip": "10.20.6.106",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-07",
+    "nome": "Doca D4 — expedição",
+    "zona": "EXP",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 146,
+    "status": "online",
+    "video": "operador_dirigindo",
+    "analiticos": [
+      "Contagem de volumes",
+      "Volume sem leitura",
+      "Linha virtual"
+    ],
+    "ip": "10.20.6.107",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-08",
+    "nome": "Doca D5/D6 — expedição",
+    "zona": "EXP",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 259,
+    "status": "online",
+    "video": "empilhadeira_corredor",
+    "analiticos": [
+      "Contagem de volumes",
+      "Volume sem leitura"
+    ],
+    "ip": "10.20.6.108",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-09",
+    "nome": "Doca D7/D8 — expedição",
+    "zona": "EXP",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 142,
+    "status": "online",
+    "video": "conversa_operador",
+    "analiticos": [
+      "Contagem de volumes",
+      "Acesso fora de turno"
+    ],
+    "ip": "10.20.6.109",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-10",
+    "nome": "Galpão 6 — corredores A–F",
+    "zona": "SECO",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 228,
+    "status": "online",
+    "video": "empilhadeira_corredor",
+    "analiticos": [
+      "Movimentação fora de rota",
+      "Permanência"
+    ],
+    "ip": "10.20.6.110",
+    "nvr": "NVR-01",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-11",
+    "nome": "Galpão 6 — porta-paletes alto valor",
+    "zona": "SECO",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 128,
+    "status": "online",
+    "video": "inventario",
+    "analiticos": [
+      "Área restrita",
+      "Retirada de volume"
+    ],
+    "ip": "10.20.6.111",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-12",
+    "nome": "Câmara fria — porta",
+    "zona": "FRIO",
+    "modelo": "Bullet 4MP IP67",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 127,
+    "status": "online",
+    "video": "homem_andando_1",
+    "analiticos": [
+      "Porta aberta > 3 min",
+      "Acesso não autorizado"
+    ],
+    "ip": "10.20.6.112",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-13",
+    "nome": "Câmara fria — interior",
+    "zona": "FRIO",
+    "modelo": "Dome 2MP IP67",
+    "resolucao": "1920x1080",
+    "fps": 15,
+    "latencia_ms": 143,
+    "status": "online",
+    "video": "engenheiro_armazem",
+    "analiticos": [
+      "Retirada de volume",
+      "Permanência"
+    ],
+    "ip": "10.20.6.113",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-14",
+    "nome": "Congelados — porta",
+    "zona": "CONG",
+    "modelo": "Bullet 4MP IP67",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 175,
+    "status": "online",
+    "video": "homem_andando_2",
+    "analiticos": [
+      "Porta aberta > 3 min",
+      "Acesso não autorizado"
+    ],
+    "ip": "10.20.6.114",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-15",
+    "nome": "Picking — linha 1",
+    "zona": "PICK",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 179,
+    "status": "online",
+    "video": "inventario",
+    "analiticos": [
+      "Volume retirado da linha",
+      "Ocultação de item"
+    ],
+    "ip": "10.20.6.115",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-16",
+    "nome": "Picking — linha 2",
+    "zona": "PICK",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 249,
+    "status": "online",
+    "video": "galpao_industrial",
+    "analiticos": [
+      "Volume retirado da linha"
+    ],
+    "ip": "10.20.6.116",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-17",
+    "nome": "Conferência de saída",
+    "zona": "CONF",
+    "modelo": "Bullet 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 126,
+    "status": "online",
+    "video": "conversa_operador",
+    "analiticos": [
+      "Volume sem leitura",
+      "Divergência de contagem"
+    ],
+    "ip": "10.20.6.117",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-18",
+    "nome": "Avarias e devoluções",
+    "zona": "AVAR",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 170,
+    "status": "online",
+    "video": "engenheiro_armazem",
+    "analiticos": [
+      "Área restrita",
+      "Retirada de volume"
+    ],
+    "ip": "10.20.6.118",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-19",
+    "nome": "Corredor de colaboradores",
+    "zona": "VEST",
+    "modelo": "Dome 4MP",
+    "resolucao": "2560x1440",
+    "fps": 15,
+    "latencia_ms": 259,
+    "status": "online",
+    "video": "homem_andando_1",
+    "analiticos": [
+      "Volume em saída de pedestres",
+      "Permanência"
+    ],
+    "ip": "10.20.6.119",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  },
+  {
+    "id": "CAM-20",
+    "nome": "Sala técnica",
+    "zona": "TI",
+    "modelo": "Dome 2MP",
+    "resolucao": "1920x1080",
+    "fps": 6,
+    "latencia_ms": 780,
+    "status": "degradada",
+    "video": "sala_monitoramento",
+    "analiticos": [
+      "Acesso não autorizado",
+      "Obstrução de câmera"
+    ],
+    "ip": "10.20.6.120",
+    "nvr": "NVR-02",
+    "gravacao_dias": 30,
+    "privacidade_rostos": "desfoque ativo"
+  }
+]

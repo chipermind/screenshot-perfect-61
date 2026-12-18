@@ -1,0 +1,178 @@
+[
+  {
+    "sku": "10231",
+    "descricao": "Queijo parmesão peça 5 kg",
+    "zona": "FRIO",
+    "valor_unit": 412.9,
+    "alto_valor": true,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "10244",
+    "descricao": "Muçarela peça 4 kg",
+    "zona": "FRIO",
+    "valor_unit": 139.5,
+    "alto_valor": false,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "10259",
+    "descricao": "Queijo prato fatiado 1 kg",
+    "zona": "FRIO",
+    "valor_unit": 54.9,
+    "alto_valor": false,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "10302",
+    "descricao": "Presunto cozido 3,5 kg",
+    "zona": "FRIO",
+    "valor_unit": 96.4,
+    "alto_valor": false,
+    "categoria": "Frios e carnes"
+  },
+  {
+    "sku": "10318",
+    "descricao": "Peito de peru defumado 2,5 kg",
+    "zona": "FRIO",
+    "valor_unit": 168.0,
+    "alto_valor": true,
+    "categoria": "Frios e carnes"
+  },
+  {
+    "sku": "10340",
+    "descricao": "Manteiga com sal balde 5 kg",
+    "zona": "FRIO",
+    "valor_unit": 289.0,
+    "alto_valor": true,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "10355",
+    "descricao": "Requeijão culinário 1,5 kg",
+    "zona": "FRIO",
+    "valor_unit": 42.8,
+    "alto_valor": false,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "20110",
+    "descricao": "Batata pré-frita congelada 2,5 kg",
+    "zona": "CONG",
+    "valor_unit": 38.9,
+    "alto_valor": false,
+    "categoria": "Congelados e prontos"
+  },
+  {
+    "sku": "20134",
+    "descricao": "Bacon manta congelado 4 kg",
+    "zona": "CONG",
+    "valor_unit": 156.0,
+    "alto_valor": true,
+    "categoria": "Congelados e prontos"
+  },
+  {
+    "sku": "20151",
+    "descricao": "Calabresa congelada 2,5 kg",
+    "zona": "CONG",
+    "valor_unit": 72.3,
+    "alto_valor": false,
+    "categoria": "Congelados e prontos"
+  },
+  {
+    "sku": "20177",
+    "descricao": "Camarão cinza congelado 2 kg",
+    "zona": "CONG",
+    "valor_unit": 238.0,
+    "alto_valor": true,
+    "categoria": "Congelados e prontos"
+  },
+  {
+    "sku": "30012",
+    "descricao": "Azeite extra virgem 500 ml cx/12",
+    "zona": "SECO",
+    "valor_unit": 420.0,
+    "alto_valor": true,
+    "categoria": "Azeites e vinagres"
+  },
+  {
+    "sku": "30027",
+    "descricao": "Molho de tomate 2 kg cx/6",
+    "zona": "SECO",
+    "valor_unit": 61.2,
+    "alto_valor": false,
+    "categoria": "Mercearia"
+  },
+  {
+    "sku": "30041",
+    "descricao": "Creme de leite 1 L cx/12",
+    "zona": "SECO",
+    "valor_unit": 118.8,
+    "alto_valor": false,
+    "categoria": "Mercearia"
+  },
+  {
+    "sku": "30066",
+    "descricao": "Farinha de trigo tipo 1 25 kg",
+    "zona": "SECO",
+    "valor_unit": 96.0,
+    "alto_valor": false,
+    "categoria": "Mercearia"
+  },
+  {
+    "sku": "30089",
+    "descricao": "Chocolate em barra 2,1 kg",
+    "zona": "SECO",
+    "valor_unit": 132.0,
+    "alto_valor": true,
+    "categoria": "Doces e confeitaria"
+  },
+  {
+    "sku": "30105",
+    "descricao": "Massa grano duro 5 kg",
+    "zona": "SECO",
+    "valor_unit": 58.0,
+    "alto_valor": false,
+    "categoria": "Massas"
+  },
+  {
+    "sku": "30118",
+    "descricao": "Orégano desidratado 1 kg",
+    "zona": "SECO",
+    "valor_unit": 64.5,
+    "alto_valor": false,
+    "categoria": "Molhos, temperos e especiarias"
+  },
+  {
+    "sku": "30132",
+    "descricao": "Mel puro bisnaga 1 kg cx/6",
+    "zona": "SECO",
+    "valor_unit": 186.0,
+    "alto_valor": true,
+    "categoria": "Mel, açúcares e cremes"
+  },
+  {
+    "sku": "10377",
+    "descricao": "Gorgonzola peça 1,5 kg",
+    "zona": "FRIO",
+    "valor_unit": 132.0,
+    "alto_valor": true,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "10391",
+    "descricao": "Cream cheese balde 3,6 kg",
+    "zona": "FRIO",
+    "valor_unit": 148.0,
+    "alto_valor": true,
+    "categoria": "Laticínios e queijos"
+  },
+  {
+    "sku": "20190",
+    "descricao": "Picanha congelada peça ~1,3 kg",
+    "zona": "CONG",
+    "valor_unit": 118.0,
+    "alto_valor": true,
+    "categoria": "Frios e carnes"
+  }
+]

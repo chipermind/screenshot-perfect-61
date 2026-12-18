@@ -1,0 +1,28 @@
+[
+  {
+    "hora": "21:47",
+    "titulo": "🔴 AntiF · CRÍTICO",
+    "texto": "Doca D5: 3 caixas saíram sem leitura no WMS (Parmesão peça 5 kg). Pedido PV-88412.",
+    "botoes": [
+      "Ver ao vivo",
+      "Abrir ocorrência"
+    ]
+  },
+  {
+    "hora": "03:27",
+    "titulo": "🟠 AntiF · Câmara de congelados",
+    "texto": "Porta aberta há 3 min. Temperatura −15,8 °C e subindo.",
+    "botoes": [
+      "Ver câmera",
+      "Avisar supervisor"
+    ]
+  },
+  {
+    "hora": "06:02",
+    "titulo": "📊 AntiF · Resumo da noite",
+    "texto": "10 eventos · 2 escalados · 0 câmeras offline · R$ 1.238,70 em divergência para validar.",
+    "botoes": [
+      "Abrir resumo"
+    ]
+  }
+]

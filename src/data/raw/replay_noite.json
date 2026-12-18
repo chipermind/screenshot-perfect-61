@@ -1,0 +1,170 @@
+{
+  "inicio": "17/12/2026 22:00",
+  "fim": "18/12/2026 06:00",
+  "duracao_replay_s": 60,
+  "marcos": [
+    {
+      "hora": "22:04",
+      "camera": "CAM-01",
+      "tipo": "LPR",
+      "descricao": "Carreta QYB-7A30 entra para carregamento noturno"
+    },
+    {
+      "hora": "22:31",
+      "camera": "CAM-07",
+      "tipo": "CONTAGEM",
+      "descricao": "D4 · 64 volumes contados = WMS"
+    },
+    {
+      "hora": "23:12",
+      "camera": "CAM-19",
+      "tipo": "PERMANENCIA_ANOMALA",
+      "descricao": "Permanência de 6 min no corredor de colaboradores"
+    },
+    {
+      "hora": "23:58",
+      "camera": "CAM-10",
+      "tipo": "MOVIMENTO_FORA_ROTA",
+      "descricao": "Empilhadeira fora da rota prevista, corredor C"
+    },
+    {
+      "hora": "00:47",
+      "camera": "CAM-03",
+      "tipo": "INTRUSAO",
+      "descricao": "Movimento no perímetro do pátio — gato (descartado automaticamente)"
+    },
+    {
+      "hora": "01:36",
+      "camera": "CAM-17",
+      "tipo": "CONTAGEM",
+      "descricao": "Conferência · 3 cargas fechadas sem divergência"
+    },
+    {
+      "hora": "02:15",
+      "camera": "CAM-11",
+      "tipo": "ACESSO_FORA_TURNO",
+      "descricao": "Acesso à gaiola de alto valor sem OS — supervisor confirmou inventário"
+    },
+    {
+      "hora": "03:24",
+      "camera": "CAM-14",
+      "tipo": "PORTA_CAMARA_ABERTA",
+      "descricao": "Congelados: porta aberta 11 min (OC-26998)"
+    },
+    {
+      "hora": "04:40",
+      "camera": "CAM-04",
+      "tipo": "VEICULO_PARADO",
+      "descricao": "Veículo parado 38 min fora da janela"
+    },
+    {
+      "hora": "05:52",
+      "camera": "CAM-02",
+      "tipo": "CONTAGEM",
+      "descricao": "Troca de turno: 41 entradas / 38 saídas na catraca"
+    }
+  ],
+  "trilhas_gemeo_digital": {
+    "empilhadeira_1": [
+      [
+        560,
+        350
+      ],
+      [
+        560,
+        200
+      ],
+      [
+        640,
+        200
+      ],
+      [
+        640,
+        330
+      ],
+      [
+        480,
+        420
+      ],
+      [
+        380,
+        520
+      ],
+      [
+        330,
+        560
+      ]
+    ],
+    "empilhadeira_2": [
+      [
+        600,
+        470
+      ],
+      [
+        700,
+        470
+      ],
+      [
+        700,
+        540
+      ],
+      [
+        520,
+        540
+      ],
+      [
+        400,
+        640
+      ],
+      [
+        330,
+        660
+      ]
+    ],
+    "pessoa_t3_0412": [
+      [
+        1040,
+        120
+      ],
+      [
+        960,
+        180
+      ],
+      [
+        700,
+        420
+      ],
+      [
+        420,
+        560
+      ],
+      [
+        330,
+        570
+      ]
+    ],
+    "carreta_PCX-4F21": [
+      [
+        140,
+        95
+      ],
+      [
+        140,
+        560
+      ],
+      [
+        230,
+        570
+      ],
+      [
+        140,
+        560
+      ],
+      [
+        140,
+        95
+      ]
+    ]
+  },
+  "resumo": "10 eventos relevantes na madrugada · 2 escalados · 1 confirmado (cadeia fria) · 1 em análise (Doca D5, OC-26999) · 6 descartados ou rotina"
+}

@@ -1,0 +1,85 @@
+{
+  "manchetes": [
+    {
+      "fonte": "Portal de Prefeitura",
+      "data": "2026-12-09",
+      "titulo": "Polícia Civil realiza operação contra grupo suspeito de roubar carga de combustível em Vitória de Santo Antão",
+      "url": "https://portaldeprefeitura.com.br/policia/policia-civil-realiza-operacao-contra-grupo-suspeito-de-roubar-carga/636981/"
+    },
+    {
+      "fonte": "Portal de Prefeitura",
+      "data": "2026-11-26",
+      "titulo": "Operação policial mira suspeitos de desviar cargas em três cidades de Pernambuco",
+      "url": "https://portaldeprefeitura.com.br/policia/operacao-policial-mira-suspeitos-de-desviar-cargas-em-tres-cidades-de/636546/"
+    },
+    {
+      "fonte": "Portal de Prefeitura",
+      "data": "2026-11-09",
+      "titulo": "Grupo criminoso é preso por roubo e desvio de cargas e tentar subornar policiais no Grande Recife",
+      "url": "https://portaldeprefeitura.com.br/cotidiano/grupo-preso-roubo-desvio-cargas-grande-recife-suborno-policiais/635750/"
+    },
+    {
+      "fonte": "Portal de Prefeitura",
+      "data": "2026-09-26",
+      "titulo": "Polícia recupera carga de café roubada avaliada em R$ 1,1 milhão em Petrolina",
+      "url": "https://portaldeprefeitura.com.br/policia/policia-recupera-carga-de-cafe-avaliada-em-r-11-milhao-em-petrolina/632944/"
+    },
+    {
+      "fonte": "Movimento Econômico",
+      "data": "2026-05-22",
+      "titulo": "Quadrilhas mudam rotas e alvos e Nordeste chega a 20% dos roubos de carga no país",
+      "url": "https://movimentoeconomico.com.br/estados/alagoas/2026/05/22/quadrilhas-mudam-rotas-e-alvos-e-ne-chega-a-20-dos-roubos-de-carga-no-pais/"
+    },
+    {
+      "fonte": "Movimento Econômico",
+      "data": "2026-03-30",
+      "titulo": "Roubo de cargas: PE e BA lideram no Nordeste e BR-101 é a rodovia de maior risco",
+      "url": "https://movimentoeconomico.com.br/seguranca/2026/03/30/roubo-de-cargas-pe-e-ba-lideram-no-ne-e-br-101-e-a-rodovia-de-maior-risco/"
+    },
+    {
+      "fonte": "Diario de Pernambuco",
+      "data": "2026-03-31",
+      "titulo": "Quadrilha responsável por roubo de cargas é alvo de operação em Pernambuco",
+      "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/03/11711147-quadrilha-responsavel-pelo-roubo-de-cargas-e-alvo-de-operacao-deflagrada-em-pernambuco.html"
+    },
+    {
+      "fonte": "Times Brasil (CNBC)",
+      "data": "2026-02-24",
+      "titulo": "Roubo de cargas: apesar de queda no Sudeste, região concentra 70% dos casos no país",
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/transporte/roubo-de-cargas-rj-lidera-queda-sudeste-nordeste-avanca/"
+    },
+    {
+      "fonte": "KPMG / Abrappe",
+      "data": "2026-01",
+      "titulo": "Pesquisa Abrappe de Perdas no Varejo Brasileiro 2025",
+      "url": "https://kpmg.com/br/pt/home/insights/2026/01/pesquisa-abrappe.html"
+    }
+  ],
+  "estatisticas": [
+    {
+      "valor": "296",
+      "rotulo": "ocorrências de roubo de carga em PE em 2025 (3º lugar no país)",
+      "fonte": "Movimento Econômico, 30/03/2026 (NTC&Logística / nstech)",
+      "url": "https://movimentoeconomico.com.br/seguranca/2026/03/30/roubo-de-cargas-pe-e-ba-lideram-no-ne-e-br-101-e-a-rodovia-de-maior-risco/"
+    },
+    {
+      "valor": "14,2%",
+      "rotulo": "do prejuízo regional do NE em 2025 veio de cargas alimentícias",
+      "fonte": "Movimento Econômico, 30/03/2026",
+      "url": "https://movimentoeconomico.com.br/seguranca/2026/03/30/roubo-de-cargas-pe-e-ba-lideram-no-ne-e-br-101-e-a-rodovia-de-maior-risco/"
+    },
+    {
+      "valor": "20,2%",
+      "rotulo": "dos prejuízos nacionais no 1º tri/2026 ocorreram no Nordeste",
+      "fonte": "Central do Varejo (Report nstech)",
+      "url": "https://centraldovarejo.com.br/?p=41857"
+    },
+    {
+      "valor": "~84%",
+      "rotulo": "das perdas no varejo ligadas a quebras, furtos internos/externos e erros de inventário",
+      "fonte": "KPMG / Abrappe 2024",
+      "url": "https://kpmg.com/br/pt/home/insights/2024/11/pesquisa-abrappe-2024.html"
+    }
+  ],
+  "regra": "Exibir apenas título, fonte, data e link. Não copiar o texto das matérias."
+}

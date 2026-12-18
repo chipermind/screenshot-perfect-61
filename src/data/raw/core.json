@@ -1,0 +1,113 @@
+{
+  "nos_edge": [
+    {
+      "id": "EDGE-01",
+      "local": "Rack Galpão 6",
+      "gpu": "NVIDIA Jetson Orin NX 16GB",
+      "cameras": 10,
+      "uso_gpu": "62%",
+      "temp": "58 °C",
+      "status": "ok"
+    },
+    {
+      "id": "EDGE-02",
+      "local": "Rack Galpão 7",
+      "gpu": "NVIDIA Jetson Orin NX 16GB",
+      "cameras": 10,
+      "uso_gpu": "71%",
+      "temp": "61 °C",
+      "status": "ok"
+    }
+  ],
+  "servidor_central": {
+    "id": "CORE-01",
+    "local": "Sala técnica",
+    "cpu": "Xeon 16c",
+    "gpu": "RTX 4000 Ada 20GB",
+    "fila_eventos": 3,
+    "armazenamento": "18,2 / 32 TB"
+  },
+  "modelos": [
+    {
+      "nome": "AntiF-Detect",
+      "tarefa": "Detecção de pessoas, caixas, paletes, empilhadeiras e veículos",
+      "versao": "v3.4.1",
+      "mAP50": 0.912,
+      "latencia_ms": 18
+    },
+    {
+      "nome": "AntiF-Track",
+      "tarefa": "Rastreamento multi-objeto entre câmeras (sem reconhecimento facial)",
+      "versao": "v2.1.0",
+      "IDF1": 0.81,
+      "latencia_ms": 6
+    },
+    {
+      "nome": "AntiF-Count",
+      "tarefa": "Contagem de volumes em linhas virtuais de doca",
+      "versao": "v1.8.2",
+      "erro_contagem": "1,6%",
+      "latencia_ms": 9
+    },
+    {
+      "nome": "AntiF-Behavior",
+      "tarefa": "Padrões anômalos: permanência, ocultação, rota fora do processo",
+      "versao": "v1.3.0",
+      "precisao": 0.88,
+      "latencia_ms": 24
+    },
+    {
+      "nome": "AntiF-LPR",
+      "tarefa": "Leitura de placas (Mercosul e antigas)",
+      "versao": "v2.0.5",
+      "acuracia": 0.97,
+      "latencia_ms": 31
+    }
+  ],
+  "agentes": [
+    {
+      "nome": "Agente Investigador",
+      "funcao": "Monta a linha do tempo do evento entre câmeras e anexa evidências"
+    },
+    {
+      "nome": "Agente Auditor ERP/WMS",
+      "funcao": "Cruza contagem visual com pedido, NF e leituras do WMS"
+    },
+    {
+      "nome": "Agente de Relatórios",
+      "funcao": "Gera dossiê de ocorrência e relatório semanal para a gerência"
+    },
+    {
+      "nome": "Agente Sentinela",
+      "funcao": "Monitora saúde das câmeras, obstruções e desvios de ângulo"
+    }
+  ],
+  "integracoes": [
+    {
+      "sistema": "ERP (pedidos, NF-e)",
+      "status": "conectado (simulado)",
+      "ultima_sync": "08:19"
+    },
+    {
+      "sistema": "WMS (leituras de coletor)",
+      "status": "conectado (simulado)",
+      "ultima_sync": "08:20"
+    },
+    {
+      "sistema": "NVR / CFTV existente (RTSP/ONVIF)",
+      "status": "20 streams",
+      "ultima_sync": "tempo real"
+    },
+    {
+      "sistema": "WhatsApp / e-mail de alertas",
+      "status": "ativo",
+      "ultima_sync": "08:12"
+    }
+  ],
+  "log_pipeline_exemplo": [
+    "08:20:01 EDGE-02 CAM-17 frame 1440p → detect 18ms → track 6ms → count 9ms",
+    "08:20:01 CORE-01 regra EXP-D5-LINHA disparo=0 janela=60s",
+    "08:19:58 Auditor ERP sync WMS 214 leituras / 0 divergências",
+    "08:19:40 Sentinela CAM-20 nitidez 0,42 (limite 0,55) → status degradada"
+  ]
+}

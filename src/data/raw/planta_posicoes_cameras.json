@@ -1,0 +1,102 @@
+{
+  "CAM-01": {
+    "x": 225,
+    "y": 150,
+    "angulo_graus": 135
+  },
+  "CAM-02": {
+    "x": 60,
+    "y": 155,
+    "angulo_graus": 0
+  },
+  "CAM-03": {
+    "x": 220,
+    "y": 250,
+    "angulo_graus": 135
+  },
+  "CAM-04": {
+    "x": 220,
+    "y": 700,
+    "angulo_graus": 225
+  },
+  "CAM-05": {
+    "x": 300,
+    "y": 160,
+    "angulo_graus": 0
+  },
+  "CAM-06": {
+    "x": 300,
+    "y": 210,
+    "angulo_graus": 330
+  },
+  "CAM-07": {
+    "x": 300,
+    "y": 490,
+    "angulo_graus": 10
+  },
+  "CAM-08": {
+    "x": 300,
+    "y": 570,
+    "angulo_graus": 0
+  },
+  "CAM-09": {
+    "x": 300,
+    "y": 660,
+    "angulo_graus": 340
+  },
+  "CAM-10": {
+    "x": 720,
+    "y": 345,
+    "angulo_graus": 225
+  },
+  "CAM-11": {
+    "x": 470,
+    "y": 345,
+    "angulo_graus": 200
+  },
+  "CAM-12": {
+    "x": 755,
+    "y": 200,
+    "angulo_graus": 330
+  },
+  "CAM-13": {
+    "x": 885,
+    "y": 205,
+    "angulo_graus": 215
+  },
+  "CAM-14": {
+    "x": 755,
+    "y": 340,
+    "angulo_graus": 330
+  },
+  "CAM-15": {
+    "x": 720,
+    "y": 520,
+    "angulo_graus": 180
+  },
+  "CAM-16": {
+    "x": 510,
+    "y": 575,
+    "angulo_graus": 330
+  },
+  "CAM-17": {
+    "x": 720,
+    "y": 690,
+    "angulo_graus": 200
+  },
+  "CAM-18": {
+    "x": 885,
+    "y": 690,
+    "angulo_graus": 240
+  },
+  "CAM-19": {
+    "x": 1145,
+    "y": 245,
+    "angulo_graus": 225
+  },
+  "CAM-20": {
+    "x": 1145,
+    "y": 400,
+    "angulo_graus": 225
+  }
+}

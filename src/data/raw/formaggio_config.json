@@ -1,0 +1,58 @@
+{
+  "cliente": {
+    "nome": "Formaggio Food Service",
+    "unidade": "CD Recife · Galpões 6 e 7",
+    "logo": "/brand/formaggio-logo.png",
+    "cor_primaria": "#d2232a",
+    "cor_secundaria": "#f5c400"
+  },
+  "usuario_demo": {
+    "saudacao": "Bom dia, Gerência de Logística",
+    "perfil": "Gerente de Logística",
+    "iniciais": "GL"
+  },
+  "turnos": [
+    {
+      "id": "T1",
+      "nome": "1º turno",
+      "inicio": "06:00",
+      "fim": "14:00"
+    },
+    {
+      "id": "T2",
+      "nome": "2º turno",
+      "inicio": "14:00",
+      "fim": "22:00"
+    },
+    {
+      "id": "T3",
+      "nome": "3º turno (expedição noturna)",
+      "inicio": "22:00",
+      "fim": "06:00"
+    }
+  ],
+  "docas": {
+    "recebimento": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "expedicao": [
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8"
+    ]
+  },
+  "frota_rotas": [
+    "Zona Sul / Boa Viagem",
+    "Zona Norte / Olinda / Paulista",
+    "Jaboatão / Piedade",
+    "Cabo / Suape / Porto de Galinhas",
+    "Caruaru e Agreste",
+    "Zona Oeste / Camaragibe"
+  ],
+  "plano_contratado_demo": "Operação — até 20 câmeras",
+  "instrucao": "TUDO que é específico da Formaggio vem deste arquivo. Depois da visita técnica, troque nomes de câmeras, docas, turnos e fotos reais aqui, e a demo inteira se atualiza."
+}

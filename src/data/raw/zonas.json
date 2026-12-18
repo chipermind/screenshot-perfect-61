@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PORT",
+    "nome": "Portaria / Guarita",
+    "risco": "médio"
+  },
+  {
+    "id": "PATIO",
+    "nome": "Pátio de manobras",
+    "risco": "médio"
+  },
+  {
+    "id": "REC",
+    "nome": "Docas de recebimento (D1–D3)",
+    "risco": "médio"
+  },
+  {
+    "id": "EXP",
+    "nome": "Docas de expedição (D4–D8)",
+    "risco": "alto"
+  },
+  {
+    "id": "SECO",
+    "nome": "Armazém seco — Galpão 6",
+    "risco": "médio"
+  },
+  {
+    "id": "FRIO",
+    "nome": "Câmara fria resfriados (0 a 4 °C)",
+    "risco": "alto"
+  },
+  {
+    "id": "CONG",
+    "nome": "Câmara de congelados (−18 °C)",
+    "risco": "alto"
+  },
+  {
+    "id": "PICK",
+    "nome": "Separação / Picking — Galpão 7",
+    "risco": "alto"
+  },
+  {
+    "id": "CONF",
+    "nome": "Conferência de saída",
+    "risco": "alto"
+  },
+  {
+    "id": "AVAR",
+    "nome": "Avarias e devoluções",
+    "risco": "alto"
+  },
+  {
+    "id": "VEST",
+    "nome": "Corredor de colaboradores / vestiário",
+    "risco": "médio"
+  },
+  {
+    "id": "TI",
+    "nome": "Sala técnica / servidores",
+    "risco": "baixo"
+  }
+]

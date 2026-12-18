@@ -1,0 +1,27 @@
+{
+  "razao_social": "Formaggio Distribuição de Alimentos Ltda.",
+  "nome_fantasia": "Formaggio Food Service",
+  "fundacao": "1998",
+  "endereco_cd": "Av. Mascarenhas de Moraes, 5855 — Galpões 6 e 7 — Imbiribeira, Recife/PE",
+  "porte_colaboradores": "51–200",
+  "categorias": [
+    "Laticínios e queijos",
+    "Frios e carnes",
+    "Congelados e prontos",
+    "Azeites e vinagres",
+    "Massas",
+    "Grãos",
+    "Molhos, temperos e especiarias",
+    "Doces e confeitaria",
+    "Mel, açúcares e cremes",
+    "Sucos, refrigerantes e água",
+    "Hortifruti",
+    "Linha gourmet"
+  ],
+  "publico": "Restaurantes, pizzarias, hotéis, bufês e food service em geral no Grande Recife e interior",
+  "fontes": [
+    "https://bestfoodimporters.com/company/formaggio-distribuicao-de-alimentos-ltda/",
+    "https://cnpj-api.com/en/cnpj/02870737000190"
+  ],
+  "uso_na_demo": "Usar só para personalizar textos (endereço, categorias, fundação). Não exibir CNPJ nem nomes de sócios. Os números operacionais da demo (volumes, docas, câmeras, ocorrências) são simulados."
+}

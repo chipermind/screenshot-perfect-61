@@ -1,0 +1,3719 @@
+[
+  {
+    "id": "OC-26999",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "3 caixas saíram da Doca D5 sem leitura no WMS",
+    "severidade": "crítica",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T21:47:12-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "pessoa",
+      "palete",
+      "caixa"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1238.7,
+    "colaborador": "Crachá #0412",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 6
+    },
+    "roteiro": [
+      {
+        "t": "21:46:58",
+        "evento": "Palete do pedido PV-88412 posicionado na Doca D5 (CAM-08)."
+      },
+      {
+        "t": "21:47:05",
+        "evento": "IA conta 15 caixas no palete; WMS registra 12 lidas no carregamento."
+      },
+      {
+        "t": "21:47:12",
+        "evento": "Linha virtual D5 cruzada por 3 caixas sem leitura → alerta crítico."
+      },
+      {
+        "t": "21:47:14",
+        "evento": "Agente Investigador cruza com ERP: NF 51.208 fatura 12 cx de Parmesão peça 5 kg."
+      },
+      {
+        "t": "21:47:20",
+        "evento": "Veículo PCX-4F21 (LPR, CAM-01) sai às 22:03 — 16 min após o evento."
+      },
+      {
+        "t": "21:48:02",
+        "evento": "Dossiê gerado: clipe 30 s, 6 keyframes, cruzamento ERP, trilha de auditoria."
+      },
+      {
+        "t": "07:42 (18/12)",
+        "evento": "Coordenação de Segurança abre análise; aguardando validação da Gerência de Logística."
+      }
+    ],
+    "cruzamento_erp": {
+      "pedido": "PV-88412",
+      "nf": "51.208",
+      "cliente": "Restaurante (cliente B2B) — Boa Viagem",
+      "sku": "10231",
+      "faturado": 12,
+      "separado_wms": 12,
+      "contado_ia_doca": 15,
+      "divergencia": 3,
+      "valor_divergente": 1238.7
+    }
+  },
+  {
+    "id": "OC-26998",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta da câmara de congelados aberta por 11 min — temperatura subiu para −9,1 °C",
+    "severidade": "alta",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-18T03:24:40-03:00",
+    "confianca": 0.99,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "estoque_em_risco": {
+      "descricao": "Camarão, bacon, picanha e calabresa congelados",
+      "valor": "R$ 86.400"
+    },
+    "colaborador": "Crachá #0587",
+    "status": "confirmado",
+    "validado_por": "Supervisor do 3º turno",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    },
+    "roteiro": [
+      {
+        "t": "03:24:40",
+        "evento": "CAM-14 detecta porta aberta com palete parado na soleira."
+      },
+      {
+        "t": "03:27:40",
+        "evento": "3 min sem fechamento → alerta no WhatsApp do supervisor do 3º turno."
+      },
+      {
+        "t": "03:31:05",
+        "evento": "Sensor (integração) marca −12,4 °C; alerta escala para Gerência."
+      },
+      {
+        "t": "03:35:52",
+        "evento": "Porta fechada. Pico de −9,1 °C. Lote preservado; registro para qualidade/APPCC."
+      }
+    ],
+    "telemetria": [
+      {
+        "hora": "03:10",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:11",
+        "temp_c": -18.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:12",
+        "temp_c": -18.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:13",
+        "temp_c": -18.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:14",
+        "temp_c": -18.2,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:15",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:16",
+        "temp_c": -18.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:17",
+        "temp_c": -18.2,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:18",
+        "temp_c": -18.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:19",
+        "temp_c": -18.2,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:20",
+        "temp_c": -18.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:21",
+        "temp_c": -18.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:22",
+        "temp_c": -18.2,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:23",
+        "temp_c": -18.0,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:24",
+        "temp_c": -18.2,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:25",
+        "temp_c": -17.3,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:26",
+        "temp_c": -16.3,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:27",
+        "temp_c": -15.4,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:28",
+        "temp_c": -14.7,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:29",
+        "temp_c": -13.9,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:30",
+        "temp_c": -12.9,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:31",
+        "temp_c": -12.4,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:32",
+        "temp_c": -11.3,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:33",
+        "temp_c": -10.7,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:34",
+        "temp_c": -9.9,
+        "porta": "aberta"
+      },
+      {
+        "hora": "03:35",
+        "temp_c": -9.2,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:36",
+        "temp_c": -9.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:37",
+        "temp_c": -9.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:38",
+        "temp_c": -10.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:39",
+        "temp_c": -10.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:40",
+        "temp_c": -10.6,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:41",
+        "temp_c": -11.0,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:42",
+        "temp_c": -11.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:43",
+        "temp_c": -11.8,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:44",
+        "temp_c": -12.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:45",
+        "temp_c": -12.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:46",
+        "temp_c": -12.6,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:47",
+        "temp_c": -13.0,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:48",
+        "temp_c": -13.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:49",
+        "temp_c": -13.6,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:50",
+        "temp_c": -14.0,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:51",
+        "temp_c": -14.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:52",
+        "temp_c": -14.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:53",
+        "temp_c": -14.9,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:54",
+        "temp_c": -15.4,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:55",
+        "temp_c": -15.6,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:56",
+        "temp_c": -15.9,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:57",
+        "temp_c": -16.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:58",
+        "temp_c": -16.5,
+        "porta": "fechada"
+      },
+      {
+        "hora": "03:59",
+        "temp_c": -17.0,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:00",
+        "temp_c": -17.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:01",
+        "temp_c": -17.7,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:02",
+        "temp_c": -17.9,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:03",
+        "temp_c": -18.1,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:04",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:05",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:06",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:07",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:08",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      },
+      {
+        "hora": "04:09",
+        "temp_c": -18.3,
+        "porta": "fechada"
+      }
+    ],
+    "mensagem_comercial": "Perda não é só furto: quebra da cadeia fria em uma câmara de congelados pode inutilizar dezenas de milhares de reais em minutos."
+  },
+  {
+    "id": "OC-26023",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-18T07:57:59-03:00",
+    "confianca": 0.92,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 2,
+    "valor_estimado": 840.0,
+    "colaborador": "Crachá #0873",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26048",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-18T02:14:25-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "20151",
+    "quantidade_estimada": 3,
+    "valor_estimado": 216.9,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26136",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-18T01:31:38-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26079",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T23:19:31-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10302",
+    "quantidade_estimada": 2,
+    "valor_estimado": 192.8,
+    "colaborador": "Crachá #0853",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26075",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T22:20:47-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 3,
+    "valor_estimado": 867.0,
+    "colaborador": "Crachá #0579",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26027",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-17T22:16:11-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0823",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26087",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-17T21:41:56-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10355",
+    "quantidade_estimada": 5,
+    "valor_estimado": 214.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26118",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-17T20:56:02-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20151",
+    "quantidade_estimada": 4,
+    "valor_estimado": 289.2,
+    "colaborador": "Crachá #0962",
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26069",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-17T20:45:55-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 2,
+    "valor_estimado": 192.0,
+    "colaborador": "Crachá #0357",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26002",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T18:49:18-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20110",
+    "quantidade_estimada": 2,
+    "valor_estimado": 77.8,
+    "colaborador": "Crachá #0663",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26017",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-17T17:43:55-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0934",
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26137",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-09",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T16:12:23-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 4,
+    "valor_estimado": 219.6,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26132",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-17T14:40:34-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0374",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26052",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T11:04:36-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 2,
+    "valor_estimado": 336.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26138",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-09",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T10:50:21-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 2,
+    "valor_estimado": 336.0,
+    "colaborador": "Crachá #0440",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26101",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-09",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T08:28:02-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1260.0,
+    "colaborador": null,
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26086",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-17T08:09:04-03:00",
+    "confianca": 0.9,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20134",
+    "quantidade_estimada": 3,
+    "valor_estimado": 468.0,
+    "colaborador": "Crachá #0919",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26098",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-17T06:37:25-03:00",
+    "confianca": 0.82,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30027",
+    "quantidade_estimada": 3,
+    "valor_estimado": 183.6,
+    "colaborador": "Crachá #0948",
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26083",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-16T23:34:16-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 1,
+    "valor_estimado": 412.9,
+    "colaborador": "Crachá #0316",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26012",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-18",
+    "zona": "AVAR",
+    "timestamp": "2026-12-16T19:56:36-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "20134",
+    "quantidade_estimada": 2,
+    "valor_estimado": 312.0,
+    "colaborador": "Crachá #0974",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26051",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-16T18:48:31-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 6,
+    "valor_estimado": 2477.4,
+    "colaborador": "Crachá #0352",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26063",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-16T14:45:18-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0495",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26135",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-16T14:32:29-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "20151",
+    "quantidade_estimada": 4,
+    "valor_estimado": 289.2,
+    "colaborador": "Crachá #0546",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26007",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-16T12:46:56-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 1,
+    "valor_estimado": 289.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26014",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-16T07:15:55-03:00",
+    "confianca": 0.98,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 1,
+    "valor_estimado": 96.0,
+    "colaborador": null,
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26070",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-16T06:26:36-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 2,
+    "valor_estimado": 578.0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26107",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-16T03:18:54-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 1,
+    "valor_estimado": 238.0,
+    "colaborador": "Crachá #0685",
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26046",
+    "tipo": "OBSTRUCAO_CAMERA",
+    "titulo": "Câmera obstruída ou desviada",
+    "severidade": "alta",
+    "camera": "CAM-15",
+    "zona": "PICK",
+    "timestamp": "2026-12-15T20:36:39-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0564",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26123",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-15T20:23:23-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10244",
+    "quantidade_estimada": 2,
+    "valor_estimado": 279.0,
+    "colaborador": "Crachá #0378",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26127",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-15T20:15:50-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1238.7,
+    "colaborador": "Crachá #0388",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26056",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-15T18:58:17-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 1,
+    "valor_estimado": 54.9,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26021",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-15T18:54:16-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 4,
+    "valor_estimado": 528.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26054",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-15T17:16:42-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0908",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26011",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-15T17:00:04-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0585",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26028",
+    "tipo": "OBSTRUCAO_CAMERA",
+    "titulo": "Câmera obstruída ou desviada",
+    "severidade": "alta",
+    "camera": "CAM-20",
+    "zona": "TI",
+    "timestamp": "2026-12-15T07:45:27-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26041",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-15T05:01:39-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "20110",
+    "quantidade_estimada": 3,
+    "valor_estimado": 116.7,
+    "colaborador": "Crachá #0562",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26043",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-15T01:44:53-03:00",
+    "confianca": 0.9,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26064",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-14T20:54:26-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0975",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26055",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-14T19:44:55-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 2,
+    "valor_estimado": 109.8,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26057",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-14T19:17:32-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 1,
+    "valor_estimado": 96.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26060",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-14T18:25:52-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10244",
+    "quantidade_estimada": 5,
+    "valor_estimado": 697.5,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26029",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-14T14:42:26-03:00",
+    "confianca": 0.82,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "30027",
+    "quantidade_estimada": 4,
+    "valor_estimado": 244.8,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26115",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-14T12:39:22-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30041",
+    "quantidade_estimada": 3,
+    "valor_estimado": 356.4,
+    "colaborador": "Crachá #0838",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26038",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-14T12:01:24-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "30027",
+    "quantidade_estimada": 2,
+    "valor_estimado": 122.4,
+    "colaborador": "Crachá #0703",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26121",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-14T07:38:45-03:00",
+    "confianca": 0.79,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 4,
+    "valor_estimado": 1156.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26114",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-14T06:07:03-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "30041",
+    "quantidade_estimada": 4,
+    "valor_estimado": 475.2,
+    "colaborador": "Crachá #0316",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26016",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-14T05:03:37-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 1,
+    "valor_estimado": 238.0,
+    "colaborador": "Crachá #0820",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26117",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-13T16:52:41-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 4,
+    "valor_estimado": 384.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26081",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-13T16:41:22-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0517",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26088",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-13T11:42:16-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 5,
+    "valor_estimado": 840.0,
+    "colaborador": "Crachá #0681",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26099",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-13T09:52:41-03:00",
+    "confianca": 0.82,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0971",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26082",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-13T06:08:50-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 2,
+    "valor_estimado": 109.8,
+    "colaborador": "Crachá #0451",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26093",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-13T03:19:46-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 1,
+    "valor_estimado": 54.9,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26092",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-13T00:55:09-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26005",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-12T22:25:23-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 6,
+    "valor_estimado": 1008.0,
+    "colaborador": "Crachá #0463",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26072",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-12T18:29:54-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0888",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26044",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-12T18:04:32-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 4,
+    "valor_estimado": 1651.6,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26133",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-12T14:13:21-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 3,
+    "valor_estimado": 714.0,
+    "colaborador": "Crachá #0679",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26104",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-12T11:21:43-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0972",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26006",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-12T10:29:33-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26124",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-12T08:17:15-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0566",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26039",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-12T03:29:11-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20134",
+    "quantidade_estimada": 4,
+    "valor_estimado": 624.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26076",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-11T23:18:47-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26013",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-11T22:03:43-03:00",
+    "confianca": 0.94,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10244",
+    "quantidade_estimada": 4,
+    "valor_estimado": 558.0,
+    "colaborador": "Crachá #0494",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26009",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-11T21:48:34-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 4,
+    "valor_estimado": 672.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26066",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-11T19:51:24-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 4,
+    "valor_estimado": 672.0,
+    "colaborador": "Crachá #0402",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26120",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-11T19:23:59-03:00",
+    "confianca": 0.9,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0628",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26000",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-11T17:51:55-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 4,
+    "valor_estimado": 1156.0,
+    "colaborador": "Crachá #0689",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26034",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-11T17:46:57-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26094",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-11T17:26:17-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 1,
+    "valor_estimado": 132.0,
+    "colaborador": "Crachá #0615",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26015",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-11T13:55:25-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10340",
+    "quantidade_estimada": 4,
+    "valor_estimado": 1156.0,
+    "colaborador": "Crachá #0869",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26065",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-11T08:35:48-03:00",
+    "confianca": 0.98,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 3,
+    "valor_estimado": 288.0,
+    "colaborador": "Crachá #0539",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26049",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-09",
+    "zona": "EXP",
+    "timestamp": "2026-12-11T07:16:14-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "10355",
+    "quantidade_estimada": 3,
+    "valor_estimado": 128.4,
+    "colaborador": "Crachá #0795",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26062",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-11T02:40:38-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0416",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26134",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-11T02:28:15-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10302",
+    "quantidade_estimada": 1,
+    "valor_estimado": 96.4,
+    "colaborador": "Crachá #0463",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26078",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-02",
+    "zona": "PORT",
+    "timestamp": "2026-12-11T00:56:35-03:00",
+    "confianca": 0.91,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 2,
+    "valor_estimado": 476.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26116",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-11T00:24:23-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1238.7,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26067",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-11T00:09:26-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26008",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-10T23:59:33-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 5,
+    "valor_estimado": 1190.0,
+    "colaborador": "Crachá #0546",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26102",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-13",
+    "zona": "FRIO",
+    "timestamp": "2026-12-10T23:47:57-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 2,
+    "valor_estimado": 192.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26130",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-10T22:54:05-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10355",
+    "quantidade_estimada": 3,
+    "valor_estimado": 128.4,
+    "colaborador": "Crachá #0956",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26035",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-10T14:15:17-03:00",
+    "confianca": 0.85,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 4,
+    "valor_estimado": 219.6,
+    "colaborador": "Crachá #0454",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26139",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-10T13:38:57-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 4,
+    "valor_estimado": 672.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26061",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-02",
+    "zona": "PORT",
+    "timestamp": "2026-12-10T13:03:12-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 4,
+    "valor_estimado": 952.0,
+    "colaborador": "Crachá #0434",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26112",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-09",
+    "zona": "EXP",
+    "timestamp": "2026-12-10T10:24:05-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "20110",
+    "quantidade_estimada": 1,
+    "valor_estimado": 38.9,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26089",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-09T23:35:21-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26019",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-09T23:04:34-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0461",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26131",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-09T19:38:21-03:00",
+    "confianca": 0.91,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 1,
+    "valor_estimado": 412.9,
+    "colaborador": "Crachá #0515",
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26105",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-09T18:58:22-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30027",
+    "quantidade_estimada": 2,
+    "valor_estimado": 122.4,
+    "colaborador": "Crachá #0958",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26018",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-09T15:59:16-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1260.0,
+    "colaborador": "Crachá #0374",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26059",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-09T12:52:31-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 3,
+    "valor_estimado": 396.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26090",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-09T08:06:36-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0585",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26125",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-09T07:58:31-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 2,
+    "valor_estimado": 825.8,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26001",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-09T07:02:46-03:00",
+    "confianca": 0.84,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26095",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-09T01:13:19-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 3,
+    "valor_estimado": 504.0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26058",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-08T21:36:37-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 3,
+    "valor_estimado": 396.0,
+    "colaborador": "Crachá #0967",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26003",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-08T18:38:40-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "20110",
+    "quantidade_estimada": 3,
+    "valor_estimado": 116.7,
+    "colaborador": "Crachá #0632",
+    "status": "confirmado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26031",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-08T18:21:05-03:00",
+    "confianca": 0.82,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 3,
+    "valor_estimado": 1260.0,
+    "colaborador": "Crachá #0786",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26032",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-08T17:45:44-03:00",
+    "confianca": 0.91,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 4,
+    "valor_estimado": 528.0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26100",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-08T14:48:36-03:00",
+    "confianca": 0.79,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26071",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-08T06:16:42-03:00",
+    "confianca": 0.92,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 4,
+    "valor_estimado": 528.0,
+    "colaborador": "Crachá #0653",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26080",
+    "tipo": "OBSTRUCAO_CAMERA",
+    "titulo": "Câmera obstruída ou desviada",
+    "severidade": "alta",
+    "camera": "CAM-15",
+    "zona": "PICK",
+    "timestamp": "2026-12-08T02:31:39-03:00",
+    "confianca": 0.82,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26047",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-07T22:35:00-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26108",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-07T20:51:57-03:00",
+    "confianca": 0.92,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 1,
+    "valor_estimado": 96.0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26074",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-07T20:43:53-03:00",
+    "confianca": 0.91,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 1,
+    "valor_estimado": 420.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26042",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-12",
+    "zona": "FRIO",
+    "timestamp": "2026-12-07T19:49:52-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26128",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-07T19:33:26-03:00",
+    "confianca": 0.91,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 2,
+    "valor_estimado": 109.8,
+    "colaborador": "Crachá #0829",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26097",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-07T18:18:07-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26045",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-07T15:41:17-03:00",
+    "confianca": 0.9,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 4,
+    "valor_estimado": 384.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26084",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-07T11:07:47-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 4,
+    "valor_estimado": 528.0,
+    "colaborador": "Crachá #0526",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26096",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-07T06:35:53-03:00",
+    "confianca": 0.79,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": "10259",
+    "quantidade_estimada": 4,
+    "valor_estimado": 219.6,
+    "colaborador": "Crachá #0379",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26036",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-07T05:26:26-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 5,
+    "valor_estimado": 480.0,
+    "colaborador": null,
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26024",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-07T03:59:15-03:00",
+    "confianca": 0.93,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26126",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-02",
+    "zona": "PORT",
+    "timestamp": "2026-12-07T01:34:18-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 2,
+    "valor_estimado": 264.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26033",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-11",
+    "zona": "SECO",
+    "timestamp": "2026-12-06T23:33:29-03:00",
+    "confianca": 0.8,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 2,
+    "valor_estimado": 476.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26122",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-06T23:04:42-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26010",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-06T19:12:45-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0365",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26020",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-06T18:00:42-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0588",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26053",
+    "tipo": "PORTA_CAMARA_ABERTA",
+    "titulo": "Porta de câmara aberta > 3 min",
+    "severidade": "baixa",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-06T17:49:33-03:00",
+    "confianca": 0.9,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0935",
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26037",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-06T17:30:00-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0859",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26129",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-06T16:37:11-03:00",
+    "confianca": 0.88,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0630",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26077",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-06T16:05:50-03:00",
+    "confianca": 0.87,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0953",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26109",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-06T12:34:15-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 3,
+    "valor_estimado": 396.0,
+    "colaborador": "Crachá #0588",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26004",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-06T08:17:04-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0442",
+    "status": "descartado",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26111",
+    "tipo": "RETIRADA_AREA_RESTRITA",
+    "titulo": "Retirada de volume de área restrita",
+    "severidade": "alta",
+    "camera": "CAM-18",
+    "zona": "AVAR",
+    "timestamp": "2026-12-06T03:28:57-03:00",
+    "confianca": 0.96,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10318",
+    "quantidade_estimada": 4,
+    "valor_estimado": 672.0,
+    "colaborador": null,
+    "status": "em_analise",
+    "validado_por": "Coord. Segurança",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26022",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-06T03:16:10-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30041",
+    "quantidade_estimada": 1,
+    "valor_estimado": 118.8,
+    "colaborador": "Crachá #0678",
+    "status": "em_analise",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 18,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26119",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-14",
+    "zona": "CONG",
+    "timestamp": "2026-12-06T01:41:21-03:00",
+    "confianca": 0.86,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10302",
+    "quantidade_estimada": 3,
+    "valor_estimado": 289.2,
+    "colaborador": null,
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26106",
+    "tipo": "VOLUME_SAIDA_PEDESTRE",
+    "titulo": "Volume transportado pela saída de colaboradores",
+    "severidade": "crítica",
+    "camera": "CAM-19",
+    "zona": "VEST",
+    "timestamp": "2026-12-05T23:43:58-03:00",
+    "confianca": 0.78,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30012",
+    "quantidade_estimada": 4,
+    "valor_estimado": 1680.0,
+    "colaborador": "Crachá #0519",
+    "status": "confirmado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26025",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-05T19:15:17-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "10302",
+    "quantidade_estimada": 5,
+    "valor_estimado": 482.0,
+    "colaborador": "Crachá #0771",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26068",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-05T18:34:24-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26085",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-05T18:19:29-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "pessoa"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 2,
+    "valor_estimado": 825.8,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26073",
+    "tipo": "VOLUME_SEM_LEITURA",
+    "titulo": "Volume saiu da doca sem leitura no WMS",
+    "severidade": "alta",
+    "camera": "CAM-07",
+    "zona": "EXP",
+    "timestamp": "2026-12-05T18:17:00-03:00",
+    "confianca": 0.83,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "30089",
+    "quantidade_estimada": 3,
+    "valor_estimado": 396.0,
+    "colaborador": "Crachá #0494",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26091",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-17",
+    "zona": "CONF",
+    "timestamp": "2026-12-05T16:49:52-03:00",
+    "confianca": 0.95,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 6,
+    "valor_estimado": 2477.4,
+    "colaborador": "Crachá #0579",
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26113",
+    "tipo": "ACESSO_FORA_TURNO",
+    "titulo": "Acesso a área operacional fora do turno",
+    "severidade": "média",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-05T13:53:08-03:00",
+    "confianca": 0.78,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "30066",
+    "quantidade_estimada": 1,
+    "valor_estimado": 96.0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 30,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26040",
+    "tipo": "DIVERGENCIA_CONTAGEM",
+    "titulo": "Contagem de volumes diverge do pedido",
+    "severidade": "alta",
+    "camera": "CAM-08",
+    "zona": "EXP",
+    "timestamp": "2026-12-05T11:53:05-03:00",
+    "confianca": 0.97,
+    "objetos": [
+      "pessoa",
+      "palete"
+    ],
+    "sku_relacionado": "10231",
+    "quantidade_estimada": 6,
+    "valor_estimado": 2477.4,
+    "colaborador": null,
+    "status": "novo",
+    "validado_por": null,
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26103",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-05T08:45:05-03:00",
+    "confianca": 0.98,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0462",
+    "status": "descartado",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26026",
+    "tipo": "VEICULO_PARADO",
+    "titulo": "Veículo parado no pátio fora da janela",
+    "severidade": "baixa",
+    "camera": "CAM-03",
+    "zona": "PATIO",
+    "timestamp": "2026-12-05T06:01:42-03:00",
+    "confianca": 0.79,
+    "objetos": [
+      "empilhadeira",
+      "palete"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": "Crachá #0821",
+    "status": "em_analise",
+    "validado_por": "Gerência de Logística",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26110",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-16",
+    "zona": "PICK",
+    "timestamp": "2026-12-05T05:38:08-03:00",
+    "confianca": 0.89,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26050",
+    "tipo": "MOVIMENTO_FORA_ROTA",
+    "titulo": "Empilhadeira fora da rota prevista",
+    "severidade": "baixa",
+    "camera": "CAM-10",
+    "zona": "SECO",
+    "timestamp": "2026-12-05T05:14:23-03:00",
+    "confianca": 0.81,
+    "objetos": [
+      "pessoa",
+      "caixa"
+    ],
+    "sku_relacionado": null,
+    "quantidade_estimada": null,
+    "valor_estimado": 0,
+    "colaborador": null,
+    "status": "descartado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 24,
+      "keyframes": 4
+    }
+  },
+  {
+    "id": "OC-26030",
+    "tipo": "PERMANENCIA_ANOMALA",
+    "titulo": "Permanência anômala em zona sensível",
+    "severidade": "média",
+    "camera": "CAM-04",
+    "zona": "PATIO",
+    "timestamp": "2026-12-05T00:18:13-03:00",
+    "confianca": 0.92,
+    "objetos": [
+      "veículo"
+    ],
+    "sku_relacionado": "20177",
+    "quantidade_estimada": 4,
+    "valor_estimado": 952.0,
+    "colaborador": "Crachá #0473",
+    "status": "confirmado",
+    "validado_por": "Analista PP",
+    "evidencias": {
+      "clip_s": 12,
+      "keyframes": 4
+    }
+  }
+]
